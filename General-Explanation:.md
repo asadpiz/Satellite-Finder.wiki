@@ -83,7 +83,11 @@ External programmer required?:	N
 
 
 [see full details about Arduino Due](https://www.pololu.com/product/2193/specs)
+
+
 [See The Circuit](https://www.dropbox.com/s/9xn38wysgn294pg/The%20Circuit.pdf?dl=0)
+
+
 [See The Videos](https://www.dropbox.com/sh/htuu1hpfmnk415g/AAD2GUjNECwRT8vkOysh1xl9a?dl=0)
 
 
